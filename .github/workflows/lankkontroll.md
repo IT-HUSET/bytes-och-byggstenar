@@ -7,7 +7,9 @@ permissions:
   contents: read
   issues: read
 
-engine: claude
+engine:
+  id: claude
+  model: haiku
 
 tools:
   github:
